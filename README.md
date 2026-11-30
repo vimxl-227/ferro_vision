@@ -249,7 +249,7 @@ The uploaded notebooks contain Streamlit-related code/work, but this README does
 
 ## 👩‍💻 Author
 
-## **VIMALRAJ S** 
+### **VIMALRAJ S** 
 Deep Learning | Predictive Maintenance | Computer Vision | Industrial Analytics
 
 > Update the author name, repository URL, dataset-source links, and any app instructions before publishing this README to GitHub.
